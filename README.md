@@ -7,6 +7,8 @@ Remote MCP server and plain HTTP API. Pay per call, no subscription.</p>
 
 <p align="center"><a href="https://patchwell.io">patchwell.io</a> · <a href="https://patchwell.io/quickstart">Quickstart</a> · <a href="https://patchwell.io/docs">API reference</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.patchwell">MCP Registry</a></p>
 
+<p align="center"><a href="https://glama.ai/mcp/connectors/io.patchwell/patchwell"><img src="https://glama.ai/mcp/connectors/io.patchwell/patchwell/badges/score.svg" alt="Patchwell MCP connector rated on Glama"></a></p>
+
 ---
 
 ## Tools
