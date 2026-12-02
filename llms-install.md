@@ -1,9 +1,9 @@
 # Installing Patchwell
 
-Patchwell is a hosted MCP server. There's nothing to download, build or run locally.
+Patchwell is a hosted MCP server. <!--s:storefronts.github-repo.install-hosted-->There's nothing to download, build or run locally.<!--/s-->
 
-1. Ask the user for their Patchwell API key. It starts with `pw_live_`. If they don't have one, they can get a free key
-   with $1 of credit (no card; one per email and one per network every 30 days, with a daily cap on free keys) by
+1. Ask the user for their Patchwell API key. It starts with `pw_live_`. <!--s:storefronts.github-repo.install-trial-->If they don't have one, they can get a free key
+   with $1 of credit (no card; one per email and one per network every 30 days, with a daily cap on free keys)<!--/s--> by
    running this with their own email address:
 
    ```bash
@@ -32,9 +32,10 @@ Patchwell is a hosted MCP server. There's nothing to download, build or run loca
 
 3. Check that the server lists `research_web`, `transcribe_media` and `clean_data`, plus the tools that follow long jobs
    and batches (`get_job_result`, `cancel_job`, `submit_batch`, `get_batch`, `get_batch_results`, `cancel_batch`,
-   `list_batches`) and `listen_clip`.
+   `list_batches`) and `get_audio_clip`.
    Listing tools works without a key; calling one needs it.
 
+<!--s:storefronts.github-repo.install-cost-->
 Each call spends the key's credit: $0.02 per answered research question ($0.06 with `"depth": "deep"`; declined and
 unanswered ones are free), $0.06 per audio hour (minimum $0.01 a file), $0.01 per 1,000 rows. Long jobs return a `job_id`; fetch the result with
-`get_job_result`.
+`get_job_result`.<!--/s-->

@@ -1,7 +1,7 @@
 {
   "name": "patchwell",
   "displayName": "Patchwell",
-  "version": "1.2.0",
+  "version": "1.5.0",
   "description": "Cited web research, transcription with word timestamps, and CSV or Excel cleaning with a change log.",
   "author": {
     "name": "Patchwell",

@@ -3,7 +3,7 @@
   "name": "io.patchwell/patchwell",
   "title": "Patchwell",
   "description": "Cited web research, transcription with word timestamps, and CSV/Excel cleaning with a change log.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "websiteUrl": "https://patchwell.io",
   "icons": [
     {
@@ -28,11 +28,15 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your Patchwell API key>. Free $1 key: POST https://patchwell.io/v1/credits/trial",
-          "isRequired": true,
+          "description": "Bearer <your Patchwell API key>. Listing tools needs no key; running one needs this key (the HTTP API also takes x402 payments). Free $1 key: POST https://patchwell.io/v1/credits/trial",
+          "isRequired": false,
           "isSecret": true
         }
       ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://patchwell.io/connect/"
     }
   ],
   "repository": {

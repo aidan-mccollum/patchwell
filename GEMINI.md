@@ -1,5 +1,7 @@
 # Patchwell
 
+<!--s:storefronts.github-repo.gemini-tools-->
+
 Patchwell adds paid tools. Each call spends the user's prepaid Patchwell credit, so use one only when the task needs it.
 
 - `research_web`: answers a question from the web, with a cited page for each sentence and a list of what the sources
@@ -15,8 +17,10 @@ Patchwell adds paid tools. Each call spends the user's prepaid Patchwell credit,
 If the tools aren't connected yet, tell the user to run `/mcp auth patchwell`. A browser page asks for their Patchwell
 key or gives them a free one with $1 of credit.
 
+<!--/s-->
+
 Research timing, measured:
 
 <!-- facts:research-timing -->
-A question takes about 32 seconds at the median, and 9 in 10 finish within about 53 seconds (measured over the 7 days to 2026-12-02).
+A question takes about 32 seconds at the median, and 9 in 10 finish within about 57 seconds (measured over the 7 days to 2026-12-02).
 <!-- /facts:research-timing -->
