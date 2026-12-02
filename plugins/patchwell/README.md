@@ -5,9 +5,9 @@ server entry.
 
 ## Tools
 
-- `research`: answers a question from the web with a cited page for each sentence and a list of what the sources
+- `research_web`: answers a question from the web with a cited page for each sentence and a list of what the sources
   couldn't confirm. It won't look up private people.
-- `transcribe`: audio or video URL to text with word timestamps, speaker labels, SRT and VTT.
+- `transcribe_media`: audio or video URL to text with word timestamps, speaker labels, SRT and VTT.
 - `clean_data`: CSV, Excel or JSON to clean rows plus a log of every changed value.
 - `get_job_result`: fetches the result of a long job by its `job_id`.
 - `listen_clip`: plays a moment of a transcribed recording inside the result card. Hosts that support cards keep it out

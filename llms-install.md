@@ -30,7 +30,9 @@ Patchwell is a hosted MCP server. There's nothing to download, build or run loca
    }
    ```
 
-3. Check that the server shows five tools: `research`, `transcribe`, `clean_data`, `get_job_result` and `listen_clip`.
+3. Check that the server lists `research_web`, `transcribe_media` and `clean_data`, plus the tools that follow long jobs
+   and batches (`get_job_result`, `cancel_job`, `submit_batch`, `get_batch`, `get_batch_results`, `cancel_batch`,
+   `list_batches`) and `listen_clip`.
    Listing tools works without a key; calling one needs it.
 
 Each call spends the key's credit: $0.02 per answered research question ($0.06 with `"depth": "deep"`; declined and
