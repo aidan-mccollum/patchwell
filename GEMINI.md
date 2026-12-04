@@ -22,5 +22,5 @@ key or gives them a free one with $1 of credit.
 Research timing, measured:
 
 <!-- facts:research-timing -->
-A question takes about 32 seconds at the median, and 9 in 10 finish within about 57 seconds (measured over the 7 days to 2026-12-02).
+A question takes about 32 seconds at the median, and 9 in 10 finish within about 64 seconds (measured over the 7 days to 2026-12-03).
 <!-- /facts:research-timing -->
